@@ -1,7 +1,4 @@
 <div align="center">
-<p align="center">
-  <img src="logo.png" alt="کورد لینوکس (قەزوان)" width="320">
-</p>
 
 <img src="icons/stopwatch.png" width="96" alt="Time">
 
@@ -47,6 +44,18 @@
 
 ## دامەزراندن
 
+### ڕێگای یەکەم: فایلی `.deb` (پێشنیارکراو)
+
+فایلی `study-tracker_1.0.0_all.deb` لە بەشی [Releases](https://github.com/linux-krd/time/releases) دابەزێنە و دایمەزرێنە:
+
+```bash
+sudo apt install ./study-tracker_1.0.0_all.deb
+```
+
+پێداویستییەکان خۆکار دادەمەزرێن و «کات» دەکەوێتە ناو پێڕستی بەرنامەکان.
+
+### ڕێگای دووەم: لە سەرچاوەوە
+
 ```bash
 git clone https://github.com/linux-krd/time.git
 cd time
@@ -78,6 +87,8 @@ python3 study_tracker.py
 
 داتا لێرە هەڵدەگیرێت: `~/.local/share/study-tracker/data.db`
 
+ئەگەر بە فایلی `.deb` دامەزراندووتە: `sudo apt remove study-tracker` (داتاکانت ناسڕێنەوە). ئەگەر بە `install.sh` دامەزراندووتە:
+
 ```bash
 rm ~/.local/bin/study-tracker
 rm ~/.local/share/applications/study-tracker.desktop
@@ -91,6 +102,7 @@ rm -r ~/.local/share/study-tracker      # داتاکانیش دەسڕێنەوە
 study_tracker.py   # بەرنامەکە
 icons/             # ئایکۆنەکان و لۆگۆی کورد لینوکس
 install.sh         # دامەزرێنەر بۆ دێبیان و ئوبونتو
+build_deb.sh       # دروستکردنی فایلی .deb (bash build_deb.sh)
 ```
 
 ## مۆڵەت
@@ -129,6 +141,18 @@ install.sh         # دامەزرێنەر بۆ دێبیان و ئوبونتو
 
 ## نصب
 
+### روش اول: فایل `.deb` (پیشنهادی)
+
+فایل `study-tracker_1.0.0_all.deb` را از بخش [Releases](https://github.com/linux-krd/time/releases) دانلود و نصب کنید:
+
+```bash
+sudo apt install ./study-tracker_1.0.0_all.deb
+```
+
+پیش‌نیازها خودکار نصب می‌شوند و «زمان» در منوی برنامه‌ها قرار می‌گیرد.
+
+### روش دوم: از روی سورس
+
 ```bash
 git clone https://github.com/linux-krd/time.git
 cd time
@@ -160,6 +184,8 @@ python3 study_tracker.py
 
 داده‌ها اینجا ذخیره می‌شوند: `~/.local/share/study-tracker/data.db`
 
+اگر با فایل `.deb` نصب کرده‌اید: `sudo apt remove study-tracker` (داده‌های شما پاک نمی‌شود). اگر با `install.sh` نصب کرده‌اید:
+
 ```bash
 rm ~/.local/bin/study-tracker
 rm ~/.local/share/applications/study-tracker.desktop
@@ -173,6 +199,7 @@ rm -r ~/.local/share/study-tracker      # داده‌ها هم پاک می‌ش�
 study_tracker.py   # برنامه
 icons/             # آیکون‌ها و لوگوی کورد لینوکس
 install.sh         # نصب‌کننده برای دبیان و اوبونتو
+build_deb.sh       # ساخت فایل .deb (bash build_deb.sh)
 ```
 
 ## مجوز
@@ -211,6 +238,18 @@ install.sh         # نصب‌کننده برای دبیان و اوبونتو
 
 ## Installation
 
+### Option 1: the `.deb` package (recommended)
+
+Download `study-tracker_1.0.0_all.deb` from [Releases](https://github.com/linux-krd/time/releases) and install it:
+
+```bash
+sudo apt install ./study-tracker_1.0.0_all.deb
+```
+
+Dependencies are installed automatically and **Time** appears in your applications menu.
+
+### Option 2: from source
+
 ```bash
 git clone https://github.com/linux-krd/time.git
 cd time
@@ -242,6 +281,8 @@ python3 study_tracker.py
 
 Data is stored in `~/.local/share/study-tracker/data.db`
 
+If you installed the `.deb`: `sudo apt remove study-tracker` (your data is kept). If you used `install.sh`:
+
 ```bash
 rm ~/.local/bin/study-tracker
 rm ~/.local/share/applications/study-tracker.desktop
@@ -255,6 +296,7 @@ rm -r ~/.local/share/study-tracker      # this also deletes your data
 study_tracker.py   # the app
 icons/             # icons and the Kurd Linux logo
 install.sh         # installer for Debian and Ubuntu
+build_deb.sh       # builds the .deb (bash build_deb.sh)
 ```
 
 ## License

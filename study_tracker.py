@@ -2061,6 +2061,9 @@ class App(Gtk.Window):
 
 
 def main():
+    GLib.set_prgname("study-tracker")  # window class used by the dock / desktop file
+    GLib.set_application_name("Time")
+    Gdk.set_program_class("study-tracker")
     win = App()
     win.show_all()
     Gtk.main()
