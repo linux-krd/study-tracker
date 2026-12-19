@@ -13,6 +13,7 @@
 </div>
 
 ---
+![](https://github.com/linux-krd/study-tracker/blob/main/cover/001.jpg)
 
 <a id="ku"></a>
 
@@ -36,6 +37,8 @@
 - **ڕیسێت**: سڕینەوەی کاتی ئەمڕۆ یان هەموو تۆمارەکان
 - داتاکانت **لەسەر کۆمپیوتەرەکەی خۆتدان** (SQLite) و بۆ هیچ شوێنێک نانێردرێن
 
+
+![](https://github.com/linux-krd/study-tracker/blob/main/cover/0001.jpg)
 ## پێداویستییەکان
 
 - دێبیان یان ئوبونتو (دێسکتۆپی GNOME باشترینە)
@@ -77,6 +80,8 @@ python3 study_tracker.py
 ```
 
 ## ئایکۆنی سەرووی ئوبونتو
+
+![](https://github.com/linux-krd/study-tracker/blob/main/cover/01.jpg)
 
 - کلیکی چەپ لەسەر ئایکۆن پانێڵی خێرا دەکاتەوە، کلیکی ناوەڕاست تایمەر دەست پێدەکات یان دەوەستێنێت.
 - ئوبونتو ئەم توانایەی بە ئەکستێنشنی AppIndicator هەیە. لە دێبیان: `sudo apt install gnome-shell-extension-appindicator`
